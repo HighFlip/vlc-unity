@@ -51,6 +51,7 @@ vlc_unity_cxxflags = []
 vlc_unity_ldflags = []
 
 vlc_unity_deps = [ libvlc_dep ]
+# vlc_unity_deps = []
 
 if host_system == 'darwin'
     corevideo_dep = dependency('CoreVideo', required: true)
